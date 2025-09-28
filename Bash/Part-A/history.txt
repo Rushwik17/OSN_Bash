@@ -1,0 +1,15 @@
+echo print  ; sleep 4
+echo hello & nano history.txt
+echo hello
+echo hello & sleep 1
+reveal -a
+reveal
+hop .. ..
+reveal
+hop MiniProject-0
+reveal
+hop Part-1
+reveal
+cat fileManagement.c
+sleep 3&
+cd -

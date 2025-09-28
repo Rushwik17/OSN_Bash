@@ -1,0 +1,2 @@
+a.out :  main.c queue.c execute.c display.c history.c hop.c proclore.c system_cmds.c reveal.c seek.c shrc.c activities.c iman.c pipe.c ping.c fg_bg.c
+		gcc -o a.out main.c queue.c execute.c display.c history.c hop.c proclore.c system_cmds.c reveal.c seek.c shrc.c activities.c iman.c pipe.c ping.c fg_bg.c -lpcre
